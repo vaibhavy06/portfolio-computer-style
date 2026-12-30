@@ -89,3 +89,7 @@ Personal portfolio project. Feel free to explore the code and get inspired — p
 ---
 
 ⭐ If you enjoyed exploring my desk, consider starring the repo!
+
+## 🌐 Live Demo
+
+Visit the deployed portfolio at [vaibhav-universe.vercel.app](https://vaibhav-universe.vercel.app).
